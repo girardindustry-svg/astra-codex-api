@@ -1,0 +1,82 @@
+### Check server health
+GET http://localhost:3000/health
+
+### Save a Codex version
+POST http://localhost:3000/codex
+Content-Type: application/json
+
+{
+  "version": "v1.0",
+  "label": "Initial sealed Codex",
+  "content": "This is my Codex.",
+  "tags": ["astra", "codex"],
+  "make_current": true
+}
+
+### List projects
+GET http://localhost:3000/projects
+
+### Create or update a project
+POST http://localhost:3000/projects
+Content-Type: application/json
+
+{
+  "id": "faerun-issue1",
+  "name": "Faerun Issue 1",
+  "type": "world",
+  "status": "in_progress",
+  "summary": "First issue.",
+  "metadata": { "priority": "high" }
+}
+
+### Save a snapshot
+POST http://localhost:3000/snapshots
+Content-Type: application/json
+
+{
+  "id": "snapshot-1",
+  "title": "My first snapshot",
+  "content": "Snapshot content here.",
+  "tags": ["snapshot"]
+}
+### Save real Codex v1.0
+POST http://localhost:3000/codex
+Content-Type: application/json
+
+{
+  "version": "v1.0",
+  "label": "Initial sealed Codex",
+  "content": "PASTE YOUR REAL CODEX V1.0 TEXT HERE",
+  "tags": ["astra", "codex", "canon"],
+  "make_current": true
+}
+### Create DreamCorps project
+POST http://localhost:3000/projects
+Content-Type: application/json
+
+{
+  "id": "dreamcorps-mvp",
+  "name": "DreamCorps MVP",
+  "type": "app",
+  "status": "in_progress",
+  "summary": "Narrative engine app for creators.",
+  "metadata": {
+    "stage": "design",
+    "priority": "high"
+  }
+}
+
+### Create Faerun project
+POST http://localhost:3000/projects
+Content-Type: application/json
+
+{
+  "id": "faerun-issue1",
+  "name": "Faerun Issue 1",
+  "type": "world",
+  "status": "in_progress",
+  "summary": "First issue of the Faerun comic.",
+  "metadata": {
+    "priority": "high"
+  }
+}
